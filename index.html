@@ -2,6 +2,16 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <script>
+    // M Panora QR compatibility: redirect only the legacy GitHub Pages form.
+    (function () {
+      var loc = window.location;
+      if (loc.hostname === "mredtech.github.io" &&
+          (loc.pathname === "/m_panora/" || loc.pathname === "/m_panora" || loc.pathname === "/m_panora/index.html")) {
+        loc.replace("https://mredtech.pages.dev/m_panora/" + loc.search + loc.hash);
+      }
+    })();
+  </script>
   <title>SECURE ENTRY SYSTEM</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
